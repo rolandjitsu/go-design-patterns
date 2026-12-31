@@ -2,6 +2,7 @@
 > A collection of design patterns implemented in Go
 
 [![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/rolandjitsu/go-design-patterns/test.yml?branch=main&style=flat-square)](https://github.com/rolandjitsu/go-design-patterns/actions?query=workflow%3ATest)
+[![Barnacle](https://api.barnacleci.dev/badge/rolandjitsu/go-design-patterns.svg?style=flat-square)](https://app.barnacleci.dev/rolandjitsu/go-design-patterns)
 
 ## Design Patterns
 * Creational
